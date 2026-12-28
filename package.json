@@ -1,0 +1,37 @@
+{
+  "name": "wecom-system-integration",
+  "version": "1.0.2",
+  "description": "企微系统集成怎么规划？面向企业微信（WeCom，英文检索词 wecom）/企微 IT 与数字化负责人的系统集成规划 Skill。覆盖企业微信运营中的企微怎么对接 CRM、ERP、HR 系统集成蓝图、字段映射、同步策略、接口规划、数据一致率验",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-system-integration",
+    "plugin_name": "企业微信系统集成规划",
+    "skill_id": "wecom-system-integration",
+    "skill_name": "企业微信系统集成规划",
+    "task_label": "系统集成"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "系统集成",
+    "CRM",
+    "ERP",
+    "字段映射",
+    "同步策略",
+    "接口规划",
+    "SCRM"
+  ]
+}
